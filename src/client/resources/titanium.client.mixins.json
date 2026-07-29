@@ -1,0 +1,41 @@
+{
+	"required": true,
+	"package": "net.fabric.titanium.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"MinecraftClientMixin",
+		"LevelRendererMixin",
+		"LevelExtractorMixin",
+		"GameRendererMixin",
+		"EntityRenderDispatcherMixin",
+		"BlockEntityRenderDispatcherMixin",
+		"BlockEntityTickMixin",
+		"LightEngineMixin",
+		"ParticleEngineMixin",
+		"ParticleEngineAddMixin",
+		"OptionsMixin",
+		"SectionCompilerMixin",
+		"FrustumMixin",
+		"DynamicFPSMixin",
+		"CameraMixin",
+		"EntityTickMixin",
+		"PacketBatcherMixin",
+		"ExplosionOptimizerMixin",
+		"WeatherRendererMixin",
+		"CloudRendererMixin",
+		"EntityCollisionMixin",
+		"BlockEffectMixin",
+		"ChestRendererMixin",
+		"ItemFrameRendererMixin",
+		"SectionRenderDispatcherMixin",
+		"VideoSettingsScreenMixin",
+		"TitleScreenMixin",
+		"DebugEntryVersionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

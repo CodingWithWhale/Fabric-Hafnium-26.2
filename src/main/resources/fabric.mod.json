@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "titanium",
+	"version": "${version}",
+	"name": "Titanium",
+	"description": "A premium all-in-one Minecraft client optimization mod that completely replaces the vanilla rendering and performance stack to deliver up to 5x FPS while preserving exact vanilla visuals.",
+	"authors": [
+		"Drex"
+	],
+	"contact": {
+		"homepage": "https://www.youtube.com/@The_Real_Drex",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/titanium/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.fabric.titanium.Titanium"
+		],
+		"client": [
+			"net.fabric.titanium.client.TitaniumClient"
+		]
+	},
+	"mixins": [
+		"titanium.mixins.json",
+		{
+			"config": "titanium.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
