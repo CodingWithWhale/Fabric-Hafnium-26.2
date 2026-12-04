@@ -1,31 +1,31 @@
 {
 	"schemaVersion": 1,
-	"id": "titanium",
+	"id": "hafnium",
 	"version": "${version}",
-	"name": "Titanium",
-	"description": "A premium all-in-one Minecraft client optimization mod that completely replaces the vanilla rendering and performance stack to deliver up to 5x FPS while preserving exact vanilla visuals.",
+	"name": "Hafnium",
+	"description": "A cool optimization mod.",
 	"authors": [
-		"Drex"
+		"KitRocky"
 	],
 	"contact": {
-		"homepage": "https://www.youtube.com/@The_Real_Drex",
-		"sources": ""
+		"homepage": "https://www.youtube.com/@Kit_Rocky_22",
+		"sources": "https://github.com/CodingWithWhale/Fabric-Hafnium-26.2"
 	},
-	"license": "MIT",
-	"icon": "assets/titanium/icon.png",
+	"license": "PolyForm Shield 1.0.0",
+	"icon": "assets/hafnium/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"net.fabric.titanium.Titanium"
+			"net.fabric.hafnium.Hafnium"
 		],
 		"client": [
-			"net.fabric.titanium.client.TitaniumClient"
+			"net.fabric.hafnium.client.HafniumClient"
 		]
 	},
 	"mixins": [
-		"titanium.mixins.json",
+		"hafnium.mixins.json",
 		{
-			"config": "titanium.client.mixins.json",
+			"config": "hafnium.client.mixins.json",
 			"environment": "client"
 		}
 	],
